@@ -1,0 +1,120 @@
+{"id": "S001", "query": "kingston station", "category": "commuter_rail", "gold": "place-KB-0351", "accept": ["place-KB-0351"], "note": "Kingston line"}
+{"id": "S002", "query": "Hartford Union Station", "category": "none", "gold": "NONE", "accept": [], "note": "Connecticut"}
+{"id": "S003", "query": "haymarkt", "category": "typo", "gold": "place-haecl", "accept": ["place-haecl"], "note": "Haymarket"}
+{"id": "S004", "query": "Western Ave & N Harvard St", "category": "bus_intersection", "gold": "1070", "accept": ["1070", "2561"], "note": "Allston"}
+{"id": "S005", "query": "harvard sq", "category": "station_casual", "gold": "place-harsq", "accept": ["place-harsq"], "note": "Harvard station (Red Line), not Harvard Ave"}
+{"id": "S006", "query": "Central Ave mattapan trolley", "category": "line_hint", "gold": "place-cenav", "accept": ["place-cenav"], "note": "Mattapan Line"}
+{"id": "S007", "query": "worcester union station", "category": "commuter_rail", "gold": "place-WML-0442", "accept": ["place-WML-0442"], "note": "Framingham/Worcester line"}
+{"id": "S008", "query": "Mass Ave & Beacon", "category": "bus_intersection", "gold": "95", "accept": ["95"], "note": "only one stop at this corner"}
+{"id": "S009", "query": "Kendall Heights stop", "category": "none", "gold": "NONE", "accept": [], "note": "made-up"}
+{"id": "S010", "query": "porter", "category": "station_casual", "gold": "place-portr", "accept": ["place-portr"], "note": "Porter Sq, Red Line/Fitchburg CR"}
+{"id": "S011", "query": "dtx", "category": "station_casual", "gold": "place-dwnxg", "accept": ["place-dwnxg"], "note": "common abbrev for Downtown Crossing"}
+{"id": "S012", "query": "Belmont commuter rail", "category": "line_hint", "gold": "place-FR-0064", "accept": ["place-FR-0064"], "note": "Fitchburg line Belmont"}
+{"id": "S013", "query": "Morton St fairmount line", "category": "line_hint", "gold": "place-DB-2230", "accept": ["place-DB-2230"], "note": "Fairmount line Morton Street"}
+{"id": "S014", "query": "Cummins Hwy & River St", "category": "bus_intersection", "gold": "96434", "accept": ["96434", "6368"], "note": "Mattapan"}
+{"id": "S015", "query": "lechemere", "category": "typo", "gold": "place-lech", "accept": ["place-lech"], "note": "Lechmere"}
+{"id": "S016", "query": "BC", "category": "station_casual", "gold": "place-lake", "accept": ["place-lake"], "note": "Boston College, B branch terminus"}
+{"id": "S017", "query": "framingam", "category": "typo", "gold": "place-WML-0214", "accept": ["place-WML-0214"], "note": "Framingham CR"}
+{"id": "S018", "query": "tufts medical", "category": "station_casual", "gold": "place-tumnl", "accept": ["place-tumnl"], "note": "Tufts Medical Center (OL), not Medford/Tufts"}
+{"id": "S019", "query": "wonderland", "category": "station_casual", "gold": "place-wondl", "accept": ["place-wondl"], "note": "Blue Line terminus"}
+{"id": "S020", "query": "BU stop", "category": "ambiguous", "gold": "AMBIGUOUS", "accept": ["place-bucen", "place-buest"], "note": "BU Central vs BU East"}
+{"id": "S021", "query": "harvard ave and brighton ave", "category": "bus_intersection", "gold": "1379", "accept": ["1379", "10928", "928"], "note": "Allston, both directions + cross"}
+{"id": "S022", "query": "Blue Hill Ave & Morton St", "category": "bus_intersection", "gold": "11712", "accept": ["11712", "1731", "526"], "note": "Mattapan, incl. Morton St side"}
+{"id": "S023", "query": "malden center", "category": "station_casual", "gold": "place-mlmnl", "accept": ["place-mlmnl"], "note": "Malden Center"}
+{"id": "S024", "query": "needham", "category": "ambiguous", "gold": "AMBIGUOUS", "accept": ["place-NB-0120", "place-NB-0127", "place-NB-0137"], "note": "Junction/Center/Heights"}
+{"id": "S025", "query": "Washington St on the B line", "category": "line_hint", "gold": "place-wascm", "accept": ["place-wascm"], "note": "B branch Washington Street"}
+{"id": "S026", "query": "revere beech", "category": "typo", "gold": "place-rbmnl", "accept": ["place-rbmnl"], "note": "Revere Beach"}
+{"id": "S027", "query": "Cambridge St & Prospect St", "category": "bus_intersection", "gold": "1405", "accept": ["1405", "1424", "12439", "12451"], "note": "Inman area, Cambridge"}
+{"id": "S028", "query": "Chelsea St & Warren St charlestown", "category": "bus_intersection", "gold": "12836", "accept": ["12836", "12829"], "note": "City Sq area"}
+{"id": "S029", "query": "Springfield Union Station", "category": "none", "gold": "NONE", "accept": [], "note": "outside MBTA (Springfield)"}
+{"id": "S030", "query": "Symphoney stop", "category": "typo", "gold": "place-symcl", "accept": ["place-symcl"], "note": "Symphony"}
+{"id": "S031", "query": "washington", "category": "ambiguous", "gold": "AMBIGUOUS", "accept": ["place-wascm", "place-bcnwa"], "note": "Washington Street (B) vs Washington Square (C), plus many Washington St bus stops"}
+{"id": "S032", "query": "gov center", "category": "station_casual", "gold": "place-gover", "accept": ["place-gover"], "note": "Government Center"}
+{"id": "S033", "query": "porter commuter rail", "category": "line_hint", "gold": "place-portr", "accept": ["place-portr"], "note": "Porter parent has CR platform too"}
+{"id": "S034", "query": "Harvard Ave green line", "category": "line_hint", "gold": "place-harvd", "accept": ["place-harvd"], "note": "B branch Harvard Avenue, not Harvard Sq"}
+{"id": "S035", "query": "newport RI ferry dock", "category": "none", "gold": "NONE", "accept": [], "note": "not an MBTA ferry"}
+{"id": "S036", "query": "Chestnut Hill D line", "category": "line_hint", "gold": "place-chhil", "accept": ["place-chhil"], "note": "Riverside branch Chestnut Hill"}
+{"id": "S037", "query": "charles mgh", "category": "station_casual", "gold": "place-chmnl", "accept": ["place-chmnl"], "note": "Charles/MGH"}
+{"id": "S038", "query": "lowell train station", "category": "commuter_rail", "gold": "place-NHRML-0254", "accept": ["place-NHRML-0254"], "note": "Lowell line terminus"}
+{"id": "S039", "query": "Wollastan", "category": "typo", "gold": "place-wlsta", "accept": ["place-wlsta"], "note": "Wollaston"}
+{"id": "S040", "query": "forge park", "category": "commuter_rail", "gold": "place-FB-0303", "accept": ["place-FB-0303"], "note": "Forge Park/495"}
+{"id": "S041", "query": "Portland ME transportation center", "category": "none", "gold": "NONE", "accept": [], "note": "Downeaster/Concord Coach, not MBTA"}
+{"id": "S042", "query": "welington station", "category": "typo", "gold": "place-welln", "accept": ["place-welln"], "note": "Wellington"}
+{"id": "S043", "query": "Centre St at Eliot St JP", "category": "bus_intersection", "gold": "11939", "accept": ["11939", "1939"], "note": "775 Centre St is opposite side"}
+{"id": "S044", "query": "Columbia Rd at Geneva Ave", "category": "bus_intersection", "gold": "2918", "accept": ["2918", "566", "565"], "note": "Dorchester"}
+{"id": "S045", "query": "sullivan sq", "category": "station_casual", "gold": "place-sull", "accept": ["place-sull"], "note": "Sullivan Square"}
+{"id": "S046", "query": "Kenmoore", "category": "typo", "gold": "place-kencl", "accept": ["place-kencl"], "note": "Kenmore"}
+{"id": "S047", "query": "Bowdion", "category": "typo", "gold": "place-bomnl", "accept": ["place-bomnl"], "note": "Bowdoin"}
+{"id": "S048", "query": "South St B line", "category": "line_hint", "gold": "place-sougr", "accept": ["place-sougr"], "note": "B branch South Street"}
+{"id": "S049", "query": "arlingotn", "category": "typo", "gold": "place-armnl", "accept": ["place-armnl"], "note": "Arlington (Green), transposition"}
+{"id": "S050", "query": "times square station", "category": "none", "gold": "NONE", "accept": [], "note": "NYC"}
+{"id": "S051", "query": "wellesley station", "category": "ambiguous", "gold": "AMBIGUOUS", "accept": ["place-WML-0125", "place-WML-0135", "place-WML-0147"], "note": "Farms/Hills/Square"}
+{"id": "S052", "query": "providence station", "category": "commuter_rail", "gold": "place-NEC-1851", "accept": ["place-NEC-1851"], "note": "Providence/Stoughton line"}
+{"id": "S053", "query": "mattapn", "category": "typo", "gold": "place-matt", "accept": ["place-matt"], "note": "Mattapan"}
+{"id": "S054", "query": "Elm St & Russell St somerville", "category": "bus_intersection", "gold": "2583", "accept": ["2583", "2627"], "note": "not Everett Elm/Russell"}
+{"id": "S055", "query": "Moody St & Main St waltham", "category": "bus_intersection", "gold": "86943", "accept": ["86943"], "note": "single stop"}
+{"id": "S056", "query": "Washington st at Ruggles", "category": "bus_intersection", "gold": "63", "accept": ["63", "1"], "note": "@ and opp"}
+{"id": "S057", "query": "Quahog Junction", "category": "none", "gold": "NONE", "accept": [], "note": "made-up"}
+{"id": "S058", "query": "Galen St & Water St", "category": "bus_intersection", "gold": "999", "accept": ["999"], "note": "Watertown, single stop"}
+{"id": "S059", "query": "salem depot", "category": "commuter_rail", "gold": "place-ER-0168", "accept": ["place-ER-0168"], "note": "Newburyport/Rockport line"}
+{"id": "S060", "query": "Market St & N Beacon St", "category": "bus_intersection", "gold": "1039", "accept": ["1039", "1080", "1105"], "note": "Brighton"}
+{"id": "S061", "query": "maverick", "category": "station_casual", "gold": "place-mvbcl", "accept": ["place-mvbcl"], "note": "Blue Line"}
+{"id": "S062", "query": "davis square", "category": "station_casual", "gold": "place-davis", "accept": ["place-davis"], "note": "Davis"}
+{"id": "S063", "query": "washington sq C branch", "category": "line_hint", "gold": "place-bcnwa", "accept": ["place-bcnwa"], "note": "C branch Washington Square"}
+{"id": "S064", "query": "Highland Ave & Cedar St somerville", "category": "bus_intersection", "gold": "2671", "accept": ["2671", "2677"], "note": "not Salem Cedar Rd"}
+{"id": "S065", "query": "route 128 station", "category": "commuter_rail", "gold": "place-NEC-2173", "accept": ["place-NEC-2173"], "note": "Westwood"}
+{"id": "S066", "query": "brigham circle", "category": "station_casual", "gold": "place-brmnl", "accept": ["place-brmnl"], "note": "E branch"}
+{"id": "S067", "query": "Hyde Park Ave and Glenwood Ave", "category": "bus_intersection", "gold": "22819", "accept": ["22819", "75467"], "note": "two directions"}
+{"id": "S068", "query": "Main St & Pleasant St", "category": "ambiguous", "gold": "AMBIGUOUS", "accept": ["109804", "109836", "25986", "5342", "13830", "8815"], "note": "Winthrop, Stoneham, Malden, Weymouth, Watertown all have this corner"}
+{"id": "S069", "query": "Nashua NH bus terminal", "category": "none", "gold": "NONE", "accept": [], "note": "New Hampshire, not MBTA"}
+{"id": "S070", "query": "Mass Ave orange line", "category": "line_hint", "gold": "place-masta", "accept": ["place-masta"], "note": "Massachusetts Avenue OL"}
+{"id": "S071", "query": "comm college", "category": "station_casual", "gold": "place-ccmnl", "accept": ["place-ccmnl"], "note": "Community College"}
+{"id": "S072", "query": "dudley sq", "category": "station_casual", "gold": "place-nubn", "accept": ["place-nubn"], "note": "old name of Nubian"}
+{"id": "S073", "query": "science park", "category": "station_casual", "gold": "place-spmnl", "accept": ["place-spmnl"], "note": "Science Park/West End"}
+{"id": "S074", "query": "Dudley St / Blue Hill Ave", "category": "bus_intersection", "gold": "1497", "accept": ["1497", "1576"], "note": "Roxbury"}
+{"id": "S075", "query": "chinatwon", "category": "typo", "gold": "place-chncl", "accept": ["place-chncl"], "note": "Chinatown"}
+{"id": "S076", "query": "Washington St & Corey Rd", "category": "bus_intersection", "gold": "1274", "accept": ["1274", "1294"], "note": "Brighton, two directions"}
+{"id": "S077", "query": "Main St & Chestnut St winchester", "category": "bus_intersection", "gold": "9107", "accept": ["9107", "6955"], "note": "Winchester"}
+{"id": "S078", "query": "brockton train", "category": "commuter_rail", "gold": "place-MM-0200", "accept": ["place-MM-0200"], "note": "Middleborough line Brockton"}
+{"id": "S079", "query": "coolidge corner", "category": "station_casual", "gold": "place-cool", "accept": ["place-cool"], "note": "C branch"}
+{"id": "S080", "query": "Beacon St and Washington St", "category": "ambiguous", "gold": "AMBIGUOUS", "accept": ["place-bcnwa", "1276", "1292", "2435", "2455", "3526"], "note": "Brookline Washington Sq vs Somerville vs Quincy"}
+{"id": "S081", "query": "Brainttree", "category": "typo", "gold": "place-brntn", "accept": ["place-brntn"], "note": "Braintree Red Line/CR"}
+{"id": "S082", "query": "mfa", "category": "station_casual", "gold": "place-mfa", "accept": ["place-mfa"], "note": "Museum of Fine Arts, E branch"}
+{"id": "S083", "query": "hull ferry pemberton", "category": "ferry", "gold": "Boat-Hull", "accept": ["Boat-Hull"], "note": "Hull (Pemberton Point)"}
+{"id": "S084", "query": "park st", "category": "station_casual", "gold": "place-pktrm", "accept": ["place-pktrm"], "note": "Park Street"}
+{"id": "S085", "query": "Trapelo Rd & Beech St", "category": "bus_intersection", "gold": "2102", "accept": ["2102", "2131"], "note": "Belmont"}
+{"id": "S086", "query": "nantucket ferry", "category": "none", "gold": "NONE", "accept": [], "note": "Steamship Authority, not MBTA"}
+{"id": "S087", "query": "Fenwick Square station", "category": "none", "gold": "NONE", "accept": [], "note": "made-up"}
+{"id": "S088", "query": "E Broadway & L St southie", "category": "bus_intersection", "gold": "25", "accept": ["25", "41", "886"], "note": "South Boston"}
+{"id": "S089", "query": "rowes wharf", "category": "ferry", "gold": "Boat-Rowes", "accept": ["Boat-Rowes"], "note": "Rowes Wharf"}
+{"id": "S090", "query": "Union St & Middle St braintree", "category": "bus_intersection", "gold": "38501", "accept": ["38501", "39693", "39691"], "note": "Braintree"}
+{"id": "S091", "query": "Main St & Medford St", "category": "ambiguous", "gold": "AMBIGUOUS", "accept": ["5298", "5309", "45331", "45413"], "note": "Medford vs Malden"}
+{"id": "S092", "query": "Bennington St at Byron St", "category": "bus_intersection", "gold": "5842", "accept": ["5842", "5875"], "note": "East Boston"}
+{"id": "S093", "query": "Broadway & Main St somerville", "category": "bus_intersection", "gold": "2729", "accept": ["2729", "2703", "5303"], "note": "Winter Hill"}
+{"id": "S094", "query": "fields corner", "category": "station_casual", "gold": "place-fldcr", "accept": ["place-fldcr"], "note": "Red Line Ashmont branch"}
+{"id": "S095", "query": "assembly row", "category": "station_casual", "gold": "place-astao", "accept": ["place-astao"], "note": "Assembly"}
+{"id": "S096", "query": "navy yard ferry", "category": "ferry", "gold": "Boat-Charlestown", "accept": ["Boat-Charlestown"], "note": "Charlestown Navy Yard"}
+{"id": "S097", "query": "hancock st bus stop", "category": "ambiguous", "gold": "AMBIGUOUS", "accept": ["1475", "1508", "3020", "3874", "5049"], "note": "Hancock St in Dorchester, Quincy, Braintree, Everett; no cross street"}
+{"id": "S098", "query": "Highland commuter rail", "category": "line_hint", "gold": "place-NB-0076", "accept": ["place-NB-0076"], "note": "Needham Line Highland, not Newton Highlands/Highland Ave"}
+{"id": "S099", "query": "hingham ferry", "category": "ferry", "gold": "Boat-Hingham", "accept": ["Boat-Hingham"], "note": "Hingham (Hewitts Cove)"}
+{"id": "S100", "query": "newton stop", "category": "ambiguous", "gold": "AMBIGUOUS", "accept": ["place-newto", "place-newtn", "place-WML-0081", "place-WML-0091"], "note": "several Newton stations"}
+{"id": "S101", "query": "porter sqaure", "category": "typo", "gold": "place-portr", "accept": ["place-portr"], "note": "transposed letters"}
+{"id": "S102", "query": "jfk umass", "category": "station_casual", "gold": "place-jfk", "accept": ["place-jfk"], "note": "JFK/UMass"}
+{"id": "S103", "query": "chestnut hill ave B", "category": "line_hint", "gold": "place-chill", "accept": ["place-chill"], "note": "B branch Chestnut Hill Avenue"}
+{"id": "S104", "query": "Hyde Park commuter rail", "category": "line_hint", "gold": "place-NEC-2203", "accept": ["place-NEC-2203"], "note": "Providence line Hyde Park, not Hyde Park Ave bus"}
+{"id": "S105", "query": "the pru", "category": "station_casual", "gold": "place-prmnl", "accept": ["place-prmnl"], "note": "Prudential, Green E"}
+{"id": "S106", "query": "the airport stop", "category": "station_casual", "gold": "place-aport", "accept": ["place-aport"], "note": "Blue Line Airport station"}
+{"id": "S107", "query": "state st", "category": "station_casual", "gold": "place-state", "accept": ["place-state"], "note": "State station (Blue/Orange)"}
+{"id": "S108", "query": "anderson rti", "category": "commuter_rail", "gold": "place-NHRML-0127", "accept": ["place-NHRML-0127"], "note": "Anderson/Woburn"}
+{"id": "S109", "query": "north station", "category": "station_casual", "gold": "place-north", "accept": ["place-north"], "note": "North Station"}
+{"id": "S110", "query": "winthrop ferry landing", "category": "ferry", "gold": "Boat-Winthrop", "accept": ["Boat-Winthrop"], "note": "Winthrop Landing"}
+{"id": "S111", "query": "Back Bay commuter rail", "category": "line_hint", "gold": "place-bbsta", "accept": ["place-bbsta"], "note": "Back Bay parent covers CR platforms"}
+{"id": "S112", "query": "hynes", "category": "station_casual", "gold": "place-hymnl", "accept": ["place-hymnl"], "note": "Hynes Convention Center"}
+{"id": "S113", "query": "newburyport", "category": "commuter_rail", "gold": "place-ER-0362", "accept": ["place-ER-0362"], "note": "Newburyport terminus"}
+{"id": "S114", "query": "quincy", "category": "ambiguous", "gold": "AMBIGUOUS", "accept": ["place-qnctr", "place-qamnl", "place-nqncy", "place-wlsta", "Boat-Quincy"], "note": "multiple Quincy stations + ferry"}
+{"id": "S115", "query": "kendall", "category": "station_casual", "gold": "place-knncl", "accept": ["place-knncl"], "note": "Kendall/MIT"}
+{"id": "S116", "query": "south sta", "category": "station_casual", "gold": "place-sstat", "accept": ["place-sstat"], "note": "South Station"}
+{"id": "S117", "query": "Dot Ave & Adams St", "category": "bus_intersection", "gold": "320", "accept": ["320", "346"], "note": "not 571 (Lower Mills)"}
+{"id": "S118", "query": "Central red line", "category": "line_hint", "gold": "place-cntsq", "accept": ["place-cntsq"], "note": "Central Sq, not Central Ave"}
+{"id": "S119", "query": "medford tufts", "category": "station_casual", "gold": "place-mdftf", "accept": ["place-mdftf"], "note": "Medford/Tufts GLX terminus"}
+{"id": "S120", "query": "ruggels", "category": "typo", "gold": "place-rugg", "accept": ["place-rugg"], "note": "Ruggles"}

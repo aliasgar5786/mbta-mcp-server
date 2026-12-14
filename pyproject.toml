@@ -1,0 +1,20 @@
+[project]
+name = "mbta-mcp-server"
+version = "0.1.0"
+description = "Read-only MCP server over official MBTA schedules and live feeds, with a tested stop-name resolver"
+requires-python = ">=3.10"
+dependencies = ["mcp>=2.3,<3"]
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+mbta-mcp-server = "mbta_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["mbta_mcp"]

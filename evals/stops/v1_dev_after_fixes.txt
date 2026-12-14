@@ -1,0 +1,11 @@
+substring (first hit)    right  25/120  asked  77  wrong  18
+fuzzy (closest name)     right  68/120  asked   6  wrong  46
+resolver (this repo)     right 110/120  asked   9  wrong   1
+  ambiguous          substring 7/10 w3  fuzzy 1/10 w9  resolver 9/10 w1
+  bus_intersection   substring 0/25 w0  fuzzy 24/25 w1  resolver 21/25 w0
+  commuter_rail      substring 4/10 w0  fuzzy 5/10 w5  resolver 9/10 w0
+  ferry              substring 0/5 w1  fuzzy 1/5 w2  resolver 4/5 w0
+  line_hint          substring 0/15 w0  fuzzy 3/15 w12  resolver 14/15 w0
+  none               substring 10/10 w0  fuzzy 3/10 w7  resolver 10/10 w0
+  station_casual     substring 4/30 w14  fuzzy 18/30 w8  resolver 30/30 w0
+  typo               substring 0/15 w0  fuzzy 13/15 w2  resolver 13/15 w0

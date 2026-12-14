@@ -1,0 +1,131 @@
+{
+ "n": 120,
+ "overall": {
+  "substring (first hit)": {
+   "asked": 77,
+   "right": 25,
+   "wrong": 18
+  },
+  "fuzzy (closest name)": {
+   "wrong": 46,
+   "right": 68,
+   "asked": 6
+  },
+  "resolver (this repo)": {
+   "right": 110,
+   "wrong": 1,
+   "asked": 9
+  }
+ },
+ "by_category": {
+  "commuter_rail": {
+   "substring (first hit)": {
+    "asked": 6,
+    "right": 4
+   },
+   "fuzzy (closest name)": {
+    "wrong": 5,
+    "right": 5
+   },
+   "resolver (this repo)": {
+    "right": 9,
+    "asked": 1
+   }
+  },
+  "none": {
+   "substring (first hit)": {
+    "right": 10
+   },
+   "fuzzy (closest name)": {
+    "wrong": 7,
+    "right": 3
+   },
+   "resolver (this repo)": {
+    "right": 10
+   }
+  },
+  "typo": {
+   "substring (first hit)": {
+    "asked": 15
+   },
+   "fuzzy (closest name)": {
+    "right": 13,
+    "wrong": 2
+   },
+   "resolver (this repo)": {
+    "right": 13,
+    "asked": 2
+   }
+  },
+  "bus_intersection": {
+   "substring (first hit)": {
+    "asked": 25
+   },
+   "fuzzy (closest name)": {
+    "right": 24,
+    "wrong": 1
+   },
+   "resolver (this repo)": {
+    "right": 21,
+    "asked": 4
+   }
+  },
+  "station_casual": {
+   "substring (first hit)": {
+    "wrong": 14,
+    "asked": 12,
+    "right": 4
+   },
+   "fuzzy (closest name)": {
+    "right": 18,
+    "asked": 4,
+    "wrong": 8
+   },
+   "resolver (this repo)": {
+    "right": 30
+   }
+  },
+  "line_hint": {
+   "substring (first hit)": {
+    "asked": 15
+   },
+   "fuzzy (closest name)": {
+    "wrong": 12,
+    "right": 3
+   },
+   "resolver (this repo)": {
+    "right": 14,
+    "asked": 1
+   }
+  },
+  "ambiguous": {
+   "substring (first hit)": {
+    "right": 7,
+    "wrong": 3
+   },
+   "fuzzy (closest name)": {
+    "right": 1,
+    "wrong": 9
+   },
+   "resolver (this repo)": {
+    "wrong": 1,
+    "right": 9
+   }
+  },
+  "ferry": {
+   "substring (first hit)": {
+    "asked": 4,
+    "wrong": 1
+   },
+   "fuzzy (closest name)": {
+    "wrong": 2,
+    "right": 1,
+    "asked": 2
+   },
+   "resolver (this repo)": {
+    "right": 4,
+    "asked": 1
+   }
+  }
+ }
+}

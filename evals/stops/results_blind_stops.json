@@ -1,0 +1,126 @@
+{
+ "n": 120,
+ "overall": {
+  "substring (first hit)": {
+   "wrong": 20,
+   "asked": 75,
+   "right": 25
+  },
+  "fuzzy (closest name)": {
+   "right": 75,
+   "wrong": 36,
+   "asked": 9
+  },
+  "resolver (this repo)": {
+   "right": 109,
+   "asked": 10,
+   "wrong": 1
+  }
+ },
+ "by_category": {
+  "station_casual": {
+   "substring (first hit)": {
+    "wrong": 20,
+    "asked": 6,
+    "right": 4
+   },
+   "fuzzy (closest name)": {
+    "right": 19,
+    "wrong": 7,
+    "asked": 4
+   },
+   "resolver (this repo)": {
+    "right": 28,
+    "wrong": 1,
+    "asked": 1
+   }
+  },
+  "bus_intersection": {
+   "substring (first hit)": {
+    "asked": 25
+   },
+   "fuzzy (closest name)": {
+    "right": 25
+   },
+   "resolver (this repo)": {
+    "right": 22,
+    "asked": 3
+   }
+  },
+  "typo": {
+   "substring (first hit)": {
+    "asked": 15
+   },
+   "fuzzy (closest name)": {
+    "right": 12,
+    "wrong": 3
+   },
+   "resolver (this repo)": {
+    "asked": 1,
+    "right": 14
+   }
+  },
+  "none": {
+   "substring (first hit)": {
+    "right": 10
+   },
+   "fuzzy (closest name)": {
+    "wrong": 6,
+    "right": 4
+   },
+   "resolver (this repo)": {
+    "right": 10
+   }
+  },
+  "commuter_rail": {
+   "substring (first hit)": {
+    "right": 1,
+    "asked": 9
+   },
+   "fuzzy (closest name)": {
+    "right": 8,
+    "asked": 2
+   },
+   "resolver (this repo)": {
+    "asked": 5,
+    "right": 5
+   }
+  },
+  "ferry": {
+   "substring (first hit)": {
+    "asked": 5
+   },
+   "fuzzy (closest name)": {
+    "asked": 2,
+    "right": 3
+   },
+   "resolver (this repo)": {
+    "right": 5
+   }
+  },
+  "line_hint": {
+   "substring (first hit)": {
+    "asked": 15
+   },
+   "fuzzy (closest name)": {
+    "wrong": 10,
+    "asked": 1,
+    "right": 4
+   },
+   "resolver (this repo)": {
+    "right": 15
+   }
+  },
+  "ambiguous": {
+   "substring (first hit)": {
+    "right": 10
+   },
+   "fuzzy (closest name)": {
+    "wrong": 10
+   },
+   "resolver (this repo)": {
+    "right": 10
+   }
+  }
+ }
+}

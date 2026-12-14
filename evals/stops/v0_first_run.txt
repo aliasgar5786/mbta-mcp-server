@@ -1,0 +1,14 @@
+First run of the resolver (v0) on dev_stops.jsonl, before any change. This set was written blind,
+then used to fix the resolver (v1), so it is now a DEV set. Fresh blind results are in RESULTS.md.
+
+substring (first hit)    right  25/120  asked  77  wrong  18
+fuzzy (closest name)     right  68/120  asked   6  wrong  46
+resolver v0              right  75/120  asked  42  wrong   3
+  ambiguous          resolver 8/10 w2
+  bus_intersection   resolver 3/25 w0
+  commuter_rail      resolver 5/10 w0
+  ferry              resolver 5/5 w0
+  line_hint          resolver 9/15 w0
+  none               resolver 10/10 w0
+  station_casual     resolver 22/30 w1
+  typo               resolver 13/15 w0
