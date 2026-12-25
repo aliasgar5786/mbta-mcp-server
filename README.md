@@ -51,6 +51,7 @@ Design choices that matter in a control room or a rider chat:
   candidates instead of an answer, so the assistant asks.
 - **Service-day logic done right.** GTFS times past midnight (`24:40:00`) belong to the previous service day;
   holidays and added or removed service come from `calendar_dates`.
+- **Every parameter is described.** v0.1 had good tool descriptions but no parameter descriptions, so an agent saw only `stop: string`. A linter I wrote later (agent-tool-lint) flagged 11 undocumented parameters; v0.2 adds a description with an example format to each. Lint errors went from 11 to 0. I have not measured whether this changes which tool calls an agent makes.
 - **No API key needed.** Data comes from the MBTA's public GTFS bucket and its "enhanced" GTFS-realtime JSON feeds.
 
 ## Quick start
